@@ -1,0 +1,76 @@
+{
+  "release": "26.09",
+  "graph_release": "21.06",
+  "node_types": [
+    "drug",
+    "disease",
+    "gene"
+  ],
+  "relations": {
+    "drug_treats_disease": {
+      "weight": "+1.0",
+      "source": "approved indications"
+    },
+    "drug_failed_disease": {
+      "weight": "phase-graded, see stage_weights",
+      "source": "TERMINATED trials with efficacy/futility stop reason"
+    },
+    "drug_stopped_safety_disease": {
+      "weight": "phase-graded, see stage_weights",
+      "source": "TERMINATED trials with safety stop reason; NOT an efficacy label"
+    },
+    "drug_targets_gene": {
+      "weight": "+1.0",
+      "source": "mechanism of action"
+    },
+    "disease_associated_gene": {
+      "weight": "association score",
+      "source": "OT associations"
+    },
+    "disease_subclass_of": {
+      "weight": "+1.0",
+      "source": "disease ontology"
+    },
+    "gene_interacts_gene": {
+      "weight": "interaction score",
+      "source": "OT interactions"
+    }
+  },
+  "stage_weights": {
+    "PHASE_4": -1.0,
+    "PHASE_3": -1.0,
+    "PHASE_2_3": -0.8,
+    "PHASE_2": -0.4
+  },
+  "efficacy_stop_categories": [
+    "Negative"
+  ],
+  "safety_stop_categories": [
+    "Safety_Sideeffects"
+  ],
+  "excluded": "non-TERMINATED trials; missing/unclear/admin/enrolment/business stop reasons; phase 1; pairs that are also approved",
+  "edge_columns": [
+    "src_id",
+    "src_type",
+    "relation",
+    "dst_id",
+    "dst_type",
+    "weight",
+    "trial_ids",
+    "stage",
+    "stop_category",
+    "evidence_date",
+    "source",
+    "src_idx",
+    "dst_idx"
+  ],
+  "provenance_columns_found": {
+    "trial_id": "nct_id",
+    "date": "trialStartDate"
+  },
+  "notes": [
+    "Edge weights are hand-set (deliberate deviation from learned-only relation weights); consider an unweighted ablation.",
+    "Directed edges only: no inverse relations or self-loops included. Generate them at load time.",
+    "No train/val/test split: when splitting, remove held-out drug-disease edges (positive AND failure/safety) from message passing."
+  ]
+}
