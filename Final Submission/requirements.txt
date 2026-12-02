@@ -1,0 +1,10 @@
+# torch: install the build that matches the machine (ROCm for an AMD GPU, CUDA otherwise).
+# On NVIDIA Blackwell GPUs use the CUDA 12.8 build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.5
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib     # figures (graph overview) only
+rdkit          # only to rebuild the graph with data_pipeline/build_kg.py

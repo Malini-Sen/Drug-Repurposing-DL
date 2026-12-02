@@ -1,0 +1,12 @@
+{
+  "kg": "Dataset_v3_pheno",
+  "kg_fingerprint": "13606bc58054bdd48ac4492828f12345f2c95f953a8e0f00b6bb07d23c387ecf",
+  "split": {
+    "seed": 9,
+    "val_frac": 0.1,
+    "test_frac": 0.1,
+    "eval_negatives": 5,
+    "block_related": true,
+    "trial_pairs": "off"
+  }
+}

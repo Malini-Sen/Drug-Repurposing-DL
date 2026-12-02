@@ -1,0 +1,17 @@
+{
+  "model": "sweep/combined_no_trials/combined",
+  "validation_combined": 0.5618170594094514,
+  "warnings": "",
+  "seeds": [
+    0,
+    1
+  ],
+  "settings": {
+    "dropout": 0.1,
+    "drug_features": true,
+    "kg": "Dataset_v3_pheno",
+    "negatives_all_drugs": 0.25,
+    "trial_pairs": "off"
+  },
+  "chosen_by": "overnight.py"
+}

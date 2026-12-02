@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regimen"
+version = "0.1.0"
+description = "Disease-conditioned drug ranking: R-GCN + Set Transformer on an Open Targets knowledge graph"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.5", "numpy", "pandas", "pyarrow", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
