@@ -73,8 +73,7 @@ definitions, weight scale, exclusion rules, caveats).
 ## Getting started
 
 Installation, running the shipped model, training locally or on Slurm, and rebuilding the graph are
-all covered in the [detailed README](Final%20Submission/README.md#install). For the full explanation of
-data, model and training, see [detailed README](Final%20Submission/README.md).**
+all covered in the [detailed README](Final%20Submission/README.md#install). 
 
 ## Sources
 
