@@ -5,7 +5,7 @@ come first. A relational graph network (R-GCN) reads the graph, a Set Transforme
 and a small network scores each disease-drug pair. The graph is built from Open Targets (release 26.09).
 
 This page is a short overview. **Installation, quick start, training commands and full results are in
-the [detailed README](final_submission/README.md).**
+the [detailed README](Final%20Submission/README.md).**
 
 # What's in this repository
 
@@ -14,8 +14,8 @@ the [detailed README](final_submission/README.md).**
 | [`Final Submission/`](Final%20Submission/) | The final code, trained checkpoint, results and docs. **Start here to run anything.** Its [README](Final%20Submission/README.md) covers installation and usage. |
 | [`kg_full/`](kg_full/) | The complete knowledge graph, exported with no train/val/test split. Described below. |
 | [`preprocessing/`](preprocessing/) | All versions of preprocessing done on Open Targets |
-| [`latest_complete/`](latest_complete/) |  
-| [`LLM_Try/`](LLM_Try/) | experimentation |
+| [`latest_complete/`](latest_complete/) | model code | 
+| [`LLM_Try/`](LLM_Try/) | llm parsing and aact extraction for labelling and justification |
 | [`pairs_final.parquet`](pairs_final.parquet) | The final drug-disease pairs used to build splits. |
 | [`disease_groups.parquet`](disease_groups.parquet) | Disease groupings for splitting (see below). |
 
@@ -73,8 +73,8 @@ definitions, weight scale, exclusion rules, caveats).
 ## Getting started
 
 Installation, running the shipped model, training locally or on Slurm, and rebuilding the graph are
-all covered in the [detailed README](final_submission/README.md#install). For the full explanation of
-data, model and training, see [`final_submission/docs/PROJECT_OVERVIEW.md`](final_submission/docs/PROJECT_OVERVIEW.md).
+all covered in the [detailed README](Final%20Submission/README.md#install). For the full explanation of
+data, model and training, see [detailed README](Final%20Submission/README.md).**
 
 ## Sources
 
